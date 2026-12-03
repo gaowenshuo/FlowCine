@@ -728,21 +728,6 @@
     $('#dialog-content').replaceChildren(); document.body.classList.remove('dialog-open'); returnFocus?.focus({ preventScroll: true });
   });
 
-  $('#copy-citation').addEventListener('click', async () => {
-    const text = $('#citation-text').textContent;
-    let copied = false;
-    try { if (navigator.clipboard?.writeText) { await navigator.clipboard.writeText(text); copied = true; } } catch (_) { /* Local-file fallback below. */ }
-    if (!copied) {
-      const input = document.createElement('textarea'); input.value = text;
-      input.style.cssText = 'position:fixed;left:-9999px;top:0'; document.body.append(input); input.select();
-      try { copied = document.execCommand('copy'); } catch (_) { copied = false; }
-      input.remove(); $('#copy-citation').focus({ preventScroll: true });
-    }
-    $('#copy-status').textContent = copied ? 'BibTeX copied.' : 'Select the BibTeX above to copy it.';
-    $('#copy-citation').firstChild.textContent = copied ? 'Copied ' : 'Copy BibTeX ';
-    window.setTimeout(() => { $('#copy-citation').firstChild.textContent = 'Copy BibTeX '; $('#copy-status').textContent = ''; }, 2500);
-  });
-
   document.addEventListener('visibilitychange', () => {
     players.forEach(player => document.hidden ? player.suspend() : player.maybePlay());
     if (document.hidden) pauseOrbits(); else maybePlayOrbit();
