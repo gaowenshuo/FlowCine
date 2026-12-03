@@ -2037,6 +2037,162 @@
       "source": "user-supplied/TPAMI_2026_FlowCine_gaowenshuo-3.pdf",
       "source_sha256": "163f18867a07a9b4f9759b4d10353065046df6675455bd507bede4988d32a4df",
       "operation": "render first page at 72 dpi and encode as WebP; current paper title"
+    },
+    {
+      "file": "assets/videos/man-series-02-source.mp4",
+      "source": "preprocessing/man_series_02/man_series_02.mp4",
+      "source_sha256": "5b5c229cc52ecb3e3bc414c569a40bc83928d866a2b9ead50eac8a496c731f69",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/man-series-02-source.webp",
+      "source": "preprocessing/man_series_02/man_series_02.mp4",
+      "source_sha256": "5b5c229cc52ecb3e3bc414c569a40bc83928d866a2b9ead50eac8a496c731f69",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/videos/man-series-02-edited.mp4",
+      "source": "results/flow-edit-man_series_02/output_video.mp4",
+      "source_sha256": "ae951f6f6c1ee43347aa2b73d2d020aeb8fb9e5219f0f942df7c7704547540f7",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/man-series-02-edited.webp",
+      "source": "results/flow-edit-man_series_02/output_video.mp4",
+      "source_sha256": "ae951f6f6c1ee43347aa2b73d2d020aeb8fb9e5219f0f942df7c7704547540f7",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/videos/man-series-04-source.mp4",
+      "source": "preprocessing/man_series_04/man_series_04.mp4",
+      "source_sha256": "e384ecddbf0e60746800c2b4a72d1d743bd3ea3f7fc7ac666fd97aecdc6f067d",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/man-series-04-source.webp",
+      "source": "preprocessing/man_series_04/man_series_04.mp4",
+      "source_sha256": "e384ecddbf0e60746800c2b4a72d1d743bd3ea3f7fc7ac666fd97aecdc6f067d",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/videos/man-series-04-edited.mp4",
+      "source": "results/flow-edit-man_series_04/output_video.mp4",
+      "source_sha256": "afcfd45eb11b893f8925ed344a5d91a704ac4052f80fb1c0cc5fca2b0dc96683",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/man-series-04-edited.webp",
+      "source": "results/flow-edit-man_series_04/output_video.mp4",
+      "source_sha256": "afcfd45eb11b893f8925ed344a5d91a704ac4052f80fb1c0cc5fca2b0dc96683",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/videos/man-series-03-source.mp4",
+      "source": "preprocessing/man_series_03/man_series_03.mp4",
+      "source_sha256": "1be7c8d64d5defb5c2d269976fd7db0aa06f5379bb0d7a35ab7a23d866443881",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/man-series-03-source.webp",
+      "source": "preprocessing/man_series_03/man_series_03.mp4",
+      "source_sha256": "1be7c8d64d5defb5c2d269976fd7db0aa06f5379bb0d7a35ab7a23d866443881",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/videos/man-series-03-edited.mp4",
+      "source": "results/flow-edit-man_series_03/output_video.mp4",
+      "source_sha256": "0f85cf8c0148806aebfb2fab3d3bd8ce14921bfa703a6e1d69cb1c183e8d30f9",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/man-series-03-edited.webp",
+      "source": "results/flow-edit-man_series_03/output_video.mp4",
+      "source_sha256": "0f85cf8c0148806aebfb2fab3d3bd8ce14921bfa703a6e1d69cb1c183e8d30f9",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/videos/dress-series-03-source.mp4",
+      "source": "preprocessing/dress_series_03/dress_series_03.mp4",
+      "source_sha256": "ba7b9772fa5f2ce8521fdc40902f6ce15b593727f703f3cd690ebb8c8c45b4e5",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/dress-series-03-source.webp",
+      "source": "preprocessing/dress_series_03/dress_series_03.mp4",
+      "source_sha256": "ba7b9772fa5f2ce8521fdc40902f6ce15b593727f703f3cd690ebb8c8c45b4e5",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/videos/dress-series-03-edited.mp4",
+      "source": "results/flow-edit-dress_series_03/output_video.mp4",
+      "source_sha256": "244fd03e445ae3ac77bab863bacdd708b836c99fc581973f1dc610e7cc074f74",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/dress-series-03-edited.webp",
+      "source": "results/flow-edit-dress_series_03/output_video.mp4",
+      "source_sha256": "244fd03e445ae3ac77bab863bacdd708b836c99fc581973f1dc610e7cc074f74",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/videos/dress-series-04-source.mp4",
+      "source": "preprocessing/dress_series_04/dress_series_04.mp4",
+      "source_sha256": "d27f95f4cf2778e4ff2bbe9a52542d30c8aef060b8cda189266b548ec075e85b",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/dress-series-04-source.webp",
+      "source": "preprocessing/dress_series_04/dress_series_04.mp4",
+      "source_sha256": "d27f95f4cf2778e4ff2bbe9a52542d30c8aef060b8cda189266b548ec075e85b",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/videos/dress-series-04-edited.mp4",
+      "source": "results/flow-edit-dress_series_04/output_video.mp4",
+      "source_sha256": "1f6072dadb6c139cfdd820f483a5ff7a45b7636e3fd0f65a45e0e5147d1ab603",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/dress-series-04-edited.webp",
+      "source": "results/flow-edit-dress_series_04/output_video.mp4",
+      "source_sha256": "1f6072dadb6c139cfdd820f483a5ff7a45b7636e3fd0f65a45e0e5147d1ab603",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/videos/dress-series-01-source.mp4",
+      "source": "preprocessing/dress_series_01/dress_series_01.mp4",
+      "source_sha256": "220c5b08de93a7d0ffc90608cb82d2bcb2867bca19546c1b741998910f3666d8",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/dress-series-01-source.webp",
+      "source": "preprocessing/dress_series_01/dress_series_01.mp4",
+      "source_sha256": "220c5b08de93a7d0ffc90608cb82d2bcb2867bca19546c1b741998910f3666d8",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/videos/dress-series-01-edited.mp4",
+      "source": "results/flow-edit-dress_series_01/output_video.mp4",
+      "source_sha256": "a8cde089400511528d410b9f3fc4aea1f5bd57245a4c0b66df9be7ac8d7aed9f",
+      "operation": "Frame-preserving H.264 encoding at 768 × 436 and 8 fps"
+    },
+    {
+      "file": "assets/images/dress-series-01-edited.webp",
+      "source": "results/flow-edit-dress_series_01/output_video.mp4",
+      "source_sha256": "a8cde089400511528d410b9f3fc4aea1f5bd57245a4c0b66df9be7ac8d7aed9f",
+      "operation": "WebP poster from the first frame"
+    },
+    {
+      "file": "assets/images/man-series-scene.webp",
+      "source": "examples/assets/louvre.png",
+      "source_sha256": "31b32ef5ffe642d6fd5580a7d0a414d5ab2c0526ebcce79eb29def469187a915",
+      "operation": "Aspect-preserving WebP conversion"
+    },
+    {
+      "file": "assets/images/man-series-clothing.webp",
+      "source": "examples/assets/shirt.png",
+      "source_sha256": "53e26bb6ee491471fb078be90a97339efe70ce59872e48c206b3ec43326220b8",
+      "operation": "Aspect-preserving WebP conversion"
     }
   ],
   "source_roots": {

@@ -485,50 +485,87 @@ window.FLOWCINE = {
       "height": 448
     }
   ],
-  "shots": [
-    {
-      "id": "1",
-      "source": "assets/videos/shot-1-source.mp4",
-      "edited": "assets/videos/shot-1-edited.mp4",
-      "posterSource": "assets/images/shot-1-source.webp",
-      "posterEdited": "assets/images/shot-1-edited.webp"
-    },
-    {
-      "id": "3",
-      "source": "assets/videos/shot-3-source.mp4",
-      "edited": "assets/videos/shot-3-edited.mp4",
-      "posterSource": "assets/images/shot-3-source.webp",
-      "posterEdited": "assets/images/shot-3-edited.webp"
-    },
-    {
-      "id": "5",
-      "source": "assets/videos/shot-5-source.mp4",
-      "edited": "assets/videos/shot-5-edited.mp4",
-      "posterSource": "assets/images/shot-5-source.webp",
-      "posterEdited": "assets/images/shot-5-edited.webp"
-    },
-    {
-      "id": "6",
-      "source": "assets/videos/shot-6-source.mp4",
-      "edited": "assets/videos/shot-6-edited.mp4",
-      "posterSource": "assets/images/shot-6-source.webp",
-      "posterEdited": "assets/images/shot-6-edited.webp"
-    }
-  ],
-  "seriesRefs": [
-    {
-      "label": "Scene",
-      "image": "assets/images/series-scene.webp"
-    },
-    {
-      "label": "Clothing",
-      "image": "assets/images/series-clothing.webp"
-    },
-    {
-      "label": "Prop",
-      "image": "assets/images/series-prop.webp"
-    }
-  ],
+    "series": [
+      {
+        "id": "dress",
+        "design": [
+          "Alpine lakeside",
+          "Gingham shirt",
+          "Golden apples"
+        ],
+        "refs": [
+          {
+            "label": "Scene",
+            "image": "assets/images/series-scene.webp"
+          },
+          {
+            "label": "Clothing",
+            "image": "assets/images/series-clothing.webp"
+          },
+          {
+            "label": "Prop",
+            "image": "assets/images/series-prop.webp"
+          }
+        ],
+        "shots": [
+          {
+            "source": "assets/videos/dress-series-03-source.mp4",
+            "edited": "assets/videos/dress-series-03-edited.mp4",
+            "posterSource": "assets/images/dress-series-03-source.webp",
+            "posterEdited": "assets/images/dress-series-03-edited.webp"
+          },
+          {
+            "source": "assets/videos/dress-series-04-source.mp4",
+            "edited": "assets/videos/dress-series-04-edited.mp4",
+            "posterSource": "assets/images/dress-series-04-source.webp",
+            "posterEdited": "assets/images/dress-series-04-edited.webp"
+          },
+          {
+            "source": "assets/videos/dress-series-01-source.mp4",
+            "edited": "assets/videos/dress-series-01-edited.mp4",
+            "posterSource": "assets/images/dress-series-01-source.webp",
+            "posterEdited": "assets/images/dress-series-01-edited.webp"
+          }
+        ]
+      },
+      {
+        "id": "man",
+        "design": [
+          "Museum gallery",
+          "Blue striped shirt"
+        ],
+        "refs": [
+          {
+            "label": "Scene",
+            "image": "assets/images/man-series-scene.webp"
+          },
+          {
+            "label": "Clothing",
+            "image": "assets/images/man-series-clothing.webp"
+          }
+        ],
+        "shots": [
+          {
+            "source": "assets/videos/man-series-02-source.mp4",
+            "edited": "assets/videos/man-series-02-edited.mp4",
+            "posterSource": "assets/images/man-series-02-source.webp",
+            "posterEdited": "assets/images/man-series-02-edited.webp"
+          },
+          {
+            "source": "assets/videos/man-series-04-source.mp4",
+            "edited": "assets/videos/man-series-04-edited.mp4",
+            "posterSource": "assets/images/man-series-04-source.webp",
+            "posterEdited": "assets/images/man-series-04-edited.webp"
+          },
+          {
+            "source": "assets/videos/man-series-03-source.mp4",
+            "edited": "assets/videos/man-series-03-edited.mp4",
+            "posterSource": "assets/images/man-series-03-source.webp",
+            "posterEdited": "assets/images/man-series-03-edited.webp"
+          }
+        ]
+      }
+    ],
   "native": [
     {
       "id": "0",

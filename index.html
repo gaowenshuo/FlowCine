@@ -64,11 +64,14 @@
     </div></section>
 
     <section class="multishot-section container section-anchor" id="multishot" aria-labelledby="multishot-heading">
-      <div class="section-heading"><div><p class="section-index">04 / MULTI-SHOT EDITING</p><h2 id="multishot-heading">One design.<br><em>Across the sequence.</em></h2></div><p class="section-intro">Shared instructions and references coordinate a visual design across independently processed shots, adapting it to each pose and composition.</p></div>
-      <div class="shared-design"><div><span class="micro-label">SHARED DESIGN</span><p>Alpine lakeside <span>·</span> Gingham shirt <span>·</span> Golden apples</p></div><div class="shared-refs" id="shared-refs"></div></div>
-      <div class="gallery-toolbar"><div class="segmented" id="shot-mode" role="group" aria-label="Multi-shot display mode"><button data-mode="source" aria-pressed="false">Original</button><button data-mode="split" aria-pressed="false">Split view</button><button data-mode="edited" aria-pressed="true">FlowCine</button></div><button class="quiet-button" id="play-shots" aria-pressed="false"><span class="play-symbol" aria-hidden="true">▶</span> Play all</button></div>
-      <div class="shot-grid" id="shot-grid"></div>
-      <p class="figure-note">The same supplied design is applied to different camera views and gestures. In split view, drag each divider to inspect the source and edited result.</p>
+      <div class="section-heading"><div><p class="section-index">04 / MULTI-SHOT EDITING</p><h2 id="multishot-heading">One design.<br><em>Across the sequence.</em></h2></div><p class="section-intro">Carry a setting, wardrobe, and props across cuts. FlowCine adapts the shared scene to each shot’s framing and follows the recorded performance.</p></div>
+      <div class="asset-tabs series-tabs" id="series-tabs" role="tablist" aria-label="Multi-shot examples"></div>
+      <div id="series-panel" role="tabpanel" tabindex="0">
+        <div class="shared-design"><div><span class="micro-label">SHARED DESIGN</span><p id="series-design"></p></div><div class="shared-refs" id="shared-refs"></div></div>
+        <div class="gallery-toolbar"><div class="segmented" id="shot-mode" role="group" aria-label="Multi-shot display mode"><button data-mode="source" aria-pressed="false">Original</button><button data-mode="split" aria-pressed="false">Split view</button><button data-mode="edited" aria-pressed="true">FlowCine</button></div><button class="quiet-button" id="play-shots" aria-pressed="false"><span class="play-symbol" aria-hidden="true">▶</span> Play all</button></div>
+        <div class="shot-grid" id="shot-grid"></div>
+        <p class="figure-note">In split view, drag a divider to compare the original and edited shot.</p>
+      </div>
     </section>
 
     <section class="native-section section-anchor" id="native3d" aria-labelledby="native-heading"><div class="container native-layout">

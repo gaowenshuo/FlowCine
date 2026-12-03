@@ -121,7 +121,7 @@
       this.stage.setAttribute('aria-label', `${labelSource} and ${labelEdited} video comparison`);
       this.timeline.value = '0';
       this.timeDisplay.textContent = '0:00 / 0:00';
-      if (reset) this.setSplit(50);
+      this.setSplit(reset ? 50 : this.split);
       if (this.visible) this.prepare();
       this.updatePlayButton();
     }
@@ -413,32 +413,76 @@
     button.append(img); figure.append(button, caption); $('#control-frames').append(figure);
   }
 
-  // Shared conditions across the four shots retained in the manuscript.
-  data.seriesRefs.forEach(ref => $('#shared-refs').append(makeReference(ref, true)));
-  const shotPlayers = data.shots.map(shot => {
-    const host = document.createElement('div'); $('#shot-grid').append(host);
-    const player = new Comparison(host);
-    player.setClips(shot.source, shot.edited, shot);
-    player.setSplit(0); player.setWipeEnabled(false);
-    return player;
+  const seriesTabs = $('#series-tabs');
+  const shotPlayers = data.series[0].shots.map(() => {
+    const host = document.createElement('div');
+    $('#shot-grid').append(host);
+    return new Comparison(host);
   });
-  $('#shot-mode').addEventListener('click', event => {
-    const button = event.target.closest('[data-mode]'); if (!button) return;
-    for (const option of $$('button', $('#shot-mode'))) option.setAttribute('aria-pressed', String(option === button));
-    const mode = button.dataset.mode;
+  const playShots = $('#play-shots');
+  let shotsPlaying = false;
+
+  function setShotPlayback(playing) {
+    shotsPlaying = playing;
+    shotPlayers.forEach(player => playing ? player.play() : player.pause());
+    $('.play-symbol', playShots).textContent = playing ? 'Ⅱ' : '▶';
+    playShots.lastChild.textContent = playing ? ' Pause all' : ' Play all';
+    playShots.setAttribute('aria-pressed', String(playing));
+  }
+
+  function selectSeries(series) {
+    setShotPlayback(false);
+    for (const tab of $$('[role="tab"]', seriesTabs)) {
+      const active = tab.id === `series-${series.id}`;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+    }
+    $('#series-panel').setAttribute('aria-labelledby', `series-${series.id}`);
+    const design = $('#series-design');
+    design.replaceChildren();
+    series.design.forEach((part, index) => {
+      if (index) {
+        const dot = document.createElement('span');
+        dot.textContent = '·';
+        design.append(' ', dot, ' ');
+      }
+      design.append(part);
+    });
+    $('#shared-refs').replaceChildren(...series.refs.map(ref => makeReference(ref, true)));
+    series.shots.forEach((shot, index) => {
+      shotPlayers[index].setClips(shot.source, shot.edited, { ...shot, reset: false });
+    });
+  }
+
+  data.series.forEach((series, index) => {
+    const tab = document.createElement('button');
+    tab.type = 'button';
+    tab.id = `series-${series.id}`;
+    tab.textContent = String(index + 1).padStart(2, '0');
+    tab.setAttribute('role', 'tab');
+    tab.setAttribute('aria-controls', 'series-panel');
+    tab.setAttribute('aria-label', `Sequence ${index + 1}, ${series.design[0]}`);
+    tab.addEventListener('click', () => selectSeries(series));
+    seriesTabs.append(tab);
+  });
+  installTabKeyboard(seriesTabs);
+
+  function setShotMode(mode) {
+    for (const option of $$('button', $('#shot-mode'))) {
+      option.setAttribute('aria-pressed', String(option.dataset.mode === mode));
+    }
     shotPlayers.forEach(player => {
       player.setSplit(mode === 'source' ? 100 : mode === 'edited' ? 0 : 50);
       player.setWipeEnabled(mode === 'split');
     });
+  }
+  $('#shot-mode').addEventListener('click', event => {
+    const button = event.target.closest('[data-mode]');
+    if (button) setShotMode(button.dataset.mode);
   });
-  let shotsPlaying = false;
-  $('#play-shots').addEventListener('click', () => {
-    shotsPlaying = !shotsPlaying;
-    shotPlayers.forEach(player => shotsPlaying ? player.play() : player.pause());
-    const button = $('#play-shots');
-    button.innerHTML = `<span class="play-symbol" aria-hidden="true">${shotsPlaying ? 'Ⅱ' : '▶'}</span> ${shotsPlaying ? 'Pause all' : 'Play all'}`;
-    button.setAttribute('aria-pressed', String(shotsPlaying));
-  });
+  playShots.addEventListener('click', () => setShotPlayback(!shotsPlaying));
+  selectSeries(data.series[0]);
+  setShotMode('edited');
 
   // Two pre-rendered 3D orbits share one phase and one set of controls.
   const orbit = $('#orbit-video');
